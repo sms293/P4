@@ -1,0 +1,59 @@
+/*DEVELOPER: Steven Santos, IS117-001, Fall 2026 */
+
+
+
+body {
+    background-color: whitesmoke;
+    color: black;
+    font-size: 1rem;
+    padding-bottom: 70px;
+}
+
+.img-setup {
+    float: left;
+    max-width: 400px;
+    margin: 15px 20px 15px 20px;
+    border-radius: 10px;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+}
+
+
+
+/* like img setup but for the images for the legends also used for the trophies so probably need a better name for this */
+.legend-img {
+    float: left;
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    /*crop picture*/
+    margin: 0 20px 15px 0;
+    border-radius: 10px;
+}
+
+/*  for mobile */
+@media (max-width: 768px) {
+    body {
+        font-size: 0.95rem;
+        /*smaller font*/
+    }
+
+    .img-setup,
+    .legend-img {
+        float: none;
+        /* remove float so text and image doesn't look cramped */
+        display: block;
+        max-width: 90%;
+        margin: 15px auto 15px auto;
+    }
+}

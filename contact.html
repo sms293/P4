@@ -1,0 +1,138 @@
+<!-- DEVELOPER: Steven Santos, IS117-001, Fall 2026 -->
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Man UTD Fan Page | Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="styles/main.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-md
+                    justify-content-start
+                    bg-light navbar-light
+                    col-12">
+        <div class="container-fluid">
+
+            <!-- Home -->
+            <a class="navbar-brand" href="index.html">Man Utd Fan Site</a>
+
+            <!-- menu icon -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Links -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="squad.html">Squad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="history-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            History
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="history.html">United History</a>
+                            <a class="dropdown-item" href="trophies.html">Trophies</a>
+                            <a class="dropdown-item" href="legends.html">Legends</a>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="news-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            News
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="news.html"> United News</a>
+                            <a class="dropdown-item" href="transfers.html">Transfer News</a>
+                            <a class="dropdown-item" href="soccer-news.html">Soccer News</a>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="schedule-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Schedule
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="schedule.html">Upcoming Games</a>
+                            <a class="dropdown-item" href="results.html">Past Results</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div class="container my-4">
+
+        <div class="row">
+            <h1 class="mb-3">Contact Us</h1>
+            <p class="mb-4">
+               Fill out this contact form to contact us about anything
+            </p>
+            <form action="">
+
+                <div class="mb-3">
+                    <label for="firstname">First Name:</label>
+                    <input type="text" class="form-control" id="firstname" placeholder="First name" name="firstname">
+                </div>
+
+                <div class="mb-3">
+                    <label for="lastname">Last Name:</label>
+                    <input type="text" class="form-control" id="lastname" placeholder="Last name" name="lastname">
+                </div>
+
+                <div class="mb-3">
+                    <label for="email">Email:</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message:</label>
+                    <textarea class="form-control" id="message" name="message" rows="4"
+                        placeholder="Write your question or suggestion"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit</button>
+
+            </form>
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer page-footer font-small ">
+        <div class="container">
+            <span>&copy; Steven Santos, 2026 | Terms Of Use | Privacy Statement</span>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

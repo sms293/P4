@@ -1,0 +1,188 @@
+<!-- DEVELOPER: Steven Santos, IS117-001, Fall 2026 -->
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Man UTD Fan Page | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="styles/main.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-md
+                    justify-content-start
+                    bg-light navbar-light
+                    col-12">
+        <div class="container-fluid">
+
+            <!-- Home -->
+            <a class="navbar-brand" href="index.html">Man Utd Fan Site</a>
+
+            <!-- menu icon -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Links -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="squad.html">Squad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="history-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            History
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="history.html">United History</a>
+                            <a class="dropdown-item" href="trophies.html">Trophies</a>
+                            <a class="dropdown-item" href="legends.html">Legends</a>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="news-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            News
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="news.html"> United News</a>
+                            <a class="dropdown-item" href="transfers.html">Transfer News</a>
+                            <a class="dropdown-item" href="soccer-news.html">Soccer News</a>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="schedule-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Schedule
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="schedule.html">Upcoming Games</a>
+                            <a class="dropdown-item" href="results.html">Past Results</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Actual page content -->
+    <div class="container my-4">
+
+        <!-- intro paragraph -->
+        <div class="text-center mb-4">
+            <h1>Welcome to the Manchester United Fan Site</h1>
+            <p class="lead">
+                This is a website created for fans who want to learn
+                more about the club and follow the team. Visitors can
+                explore Manchester United's history, trophies, legendary
+                players, current squad, news, and match schedule.
+            </p>
+        </div>
+
+        <!--  Carousel -->
+        <div id="utdCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+            <div class="carousel-inner rounded shadow">
+                <div class="carousel-item active">
+                    <img src="images/old-trafford.jpg" class="d-block w-100 img-fluid" alt="Old Trafford stadium">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p>Picture of Old Trafford</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/manutd-team.webp" class="d-block w-100 img-fluid" alt="Manchester United squad">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p>Picture of Manchester United team</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left and Right Arrows -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#utdCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#utdCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- Cards -->
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h2 class="card-title h5">History</h2>
+                        <p class="card-text">
+                            Manchester United are known as an all-time great club.
+                        </p>
+                        <a href="history.html" class="btn btn-dark">Explore History</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h2 class="card-title h5">Current Squad</h2>
+                        <p class="card-text">
+                            The current players for Manchester United for the 2026/27 season.
+                        </p>
+                        <a href="squad.html" class="btn btn-dark">View Squad</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h2 class="card-title h5">Schedule</h2>
+                        <p class="card-text">
+                            Manchester United are currently in the Premier league and Champions league.
+                        </p>
+                        <a href="schedule.html" class="btn btn-dark">See Schedule</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer page-footer font-small ">
+        <div class="container">
+            <span>&copy; Steven Santos, 2026 | Terms Of Use | Privacy Statement</span>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

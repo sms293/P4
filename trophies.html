@@ -1,0 +1,220 @@
+<!-- DEVELOPER: Steven Santos, IS117-001, Fall 2026 -->
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Man UTD Fan Page | Trophies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="styles/main.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-md
+                    justify-content-start
+                    bg-light navbar-light
+                    col-12">
+        <div class="container-fluid">
+
+            <!-- Home -->
+            <a class="navbar-brand" href="index.html">Man Utd Fan Site</a>
+
+            <!-- menu icon -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Links -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="squad.html">Squad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="history-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            History
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="history.html">United History</a>
+                            <a class="dropdown-item" href="trophies.html">Trophies</a>
+                            <a class="dropdown-item" href="legends.html">Legends</a>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="news-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            News
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="news.html"> United News</a>
+                            <a class="dropdown-item" href="transfers.html">Transfer News</a>
+                            <a class="dropdown-item" href="soccer-news.html">Soccer News</a>
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="schedule-navbardrop" data-toggle="dropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Schedule
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <a class="dropdown-item" href="schedule.html">Upcoming Games</a>
+                            <a class="dropdown-item" href="results.html">Past Results</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Actual page content -->
+    <div class="container my-4">
+        <!-- sub nav -->
+        <ul class="nav nav-pills mb-3 gap-2">
+            <li class="nav-item">
+                <a class="nav-link text-dark bg-light" href="history.html">Club History</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active bg-dark" href="trophies.html">Trophies</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark bg-light" href="legends.html">Legends</a>
+            </li>
+        </ul>
+
+        <article class="bg-white p-4 rounded shadow-sm clearfix">
+            <h1 class="mb-3">Manchester United Trophies</h1>
+
+            <!-- Intro Section -->
+            <section class="clearfix border-bottom pb-4 mb-4">
+                <img src="images/manutd-trophies.jpg" class="img-fluid img-setup"
+                    alt="Manchester's united trophy cabinet">
+                <p>
+                    Manchester United are one of the most decorated clubs in football history. Over the
+                    years, the club has won 20 English league titles, including 13 in the Premier League
+                    era, along with 3 UEFA Champions League titles, 13 FA Cups, 6 League Cups, and a
+                    record 21 FA Community Shields.
+                </p>
+            </section>
+
+            <!-- Premier League / First Division -->
+            <section class="clearfix border-bottom pb-3 mb-4">
+                <h2 class="h4 mb-3">English League Titles (First Division &amp; Premier League)</h2>
+                <img src="images/premier-league-trophy.jpg" class="img-fluid legend-img"
+                    alt="English Premier League trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 20 (7 First Division, 13 Premier League)</li>
+                    <li><strong>Years Won:</strong> 1908, 1911, 1952, 1956, 1957, 1965, 1967, 1993, 1994, 1996, 1997,
+                        1999, 2000, 2001, 2003, 2007, 2008, 2009, 2011, 2013</li>
+                    <li><strong>Highlight:</strong> Dominated the Premier League era under Sir Alex Ferguson, winning 13
+                        titles in 21 seasons.</li>
+                </ul>
+            </section>
+
+            <!-- UEFA Champions League -->
+            <section class="clearfix border-bottom pb-3 mb-4">
+                <h2 class="h4 mb-3">UEFA Champions League / European Cup</h2>
+                <img src="images/champions-league.jpg" class="img-fluid legend-img" alt="UEFA Champions League trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 3</li>
+                    <li><strong>Years Won:</strong> 1968, 1999, 2008</li>
+                    <li><strong>Highlight:</strong> Became the first English club to win the European Cup in 1968 and
+                        completed the historic Treble with a comeback against Bayern Munich in
+                        1999.</li>
+                </ul>
+            </section>
+
+            <!-- FA Cup -->
+            <section class="clearfix border-bottom pb-3 mb-4">
+                <h2 class="h4 mb-3">FA Cup</h2>
+                <img src="images/fa-cup.jpg" class="img-fluid legend-img" alt="FA Cup trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 13</li>
+                    <li><strong>Years Won:</strong> 1909, 1948, 1963, 1977, 1983, 1985, 1990, 1994, 1996, 1999, 2004,
+                        2016, 2024</li>
+                    <li><strong>Highlight:</strong> Most recently lifted the trophy in 2024 by defeating rivals
+                        Manchester City 2-1 at Wembley.</li>
+                </ul>
+            </section>
+
+            <!-- EFL Cup / Carabao Cup -->
+            <section class="clearfix border-bottom pb-3 mb-4">
+                <h2 class="h4 mb-3">EFL Cup (Carabao Cup)</h2>
+                <img src="images/carabo-cup.jpg" class="img-fluid legend-img" alt="EFL Carabao Cup trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 6</li>
+                    <li><strong>Years Won:</strong> 1991/92, 2005/06, 2008/09, 2009/10, 2016/17, 2022/23</li>
+                    <li><strong>Highlight:</strong> Won back-to-back titles in 2009 and 2010</li>
+                </ul>
+            </section>
+
+            <!-- FA Community Shield -->
+            <section class="clearfix border-bottom pb-3 mb-4">
+                <h2 class="h4 mb-3">FA Community Shield</h2>
+                <img src="images/community-shielf.jpg" class="img-fluid legend-img" alt="FA Community Shield trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 21 (17 outright, 4 shared)</li>
+                    <li><strong>Years Won:</strong> 1908, 1911, 1952, 1956, 1957, 1965*, 1967*, 1977*, 1983, 1990*,
+                        1993, 1994, 1996, 1997, 2003, 2007, 2008, 2010, 2011, 2013, 2016 (*shared)</li>
+                    <li><strong>Highlight:</strong> Manchester United hold the all-time English record for the most
+                        Community Shield victories.</li>
+                </ul>
+            </section>
+
+            <!-- UEFA Europa League -->
+            <section class="clearfix border-bottom pb-3 mb-4">
+                <h2 class="h4 mb-3">UEFA Europa League</h2>
+                <img src="images/europa-league.jpg" class="img-fluid legend-img" alt="UEFA Europa League trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 1</li>
+                    <li><strong>Years Won:</strong> 2016/17</li>
+                    <li><strong>Highlight:</strong> Defeated Ajax 2-0 in the Stockholm final, making Manchester United
+                        one of the few clubs to have won all three major UEFA club competitions.</li>
+                </ul>
+            </section>
+
+            <!-- UEFA Super Cup -->
+            <section class="clearfix">
+                <h2 class="h4 mb-3">UEFA Super Cup</h2>
+                <img src="images/uefa-super-cup.jpg" class="img-fluid legend-img" alt="UEFA Super Cup trophy">
+                <ul class="overflow-hidden">
+                    <li><strong>Total Won:</strong> 1</li>
+                    <li><strong>Years Won:</strong> 1991</li>
+                    <li><strong>Highlight:</strong> Beat Red Star Belgrade 1-0 at Old Trafford after winning the
+                        European Cup Winners' Cup earlier that year.</li>
+                </ul>
+            </section>
+        </article>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer page-footer font-small ">
+        <div class="container">
+            <span>&copy; Steven Santos, 2026 | Terms Of Use | Privacy Statement</span>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
